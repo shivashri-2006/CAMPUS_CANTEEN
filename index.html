@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Canteen</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#4CAF50">
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Canteen</h1>
+        <p>Order your favourite food!</p>
+    </header>
+
+    <main>
+        <h2>Food Menu</h2>
+
+        <div class="menu">
+
+            <div class="food">
+                <h3>Veg Burger</h3>
+                <p>₹60</p>
+                <button onclick="addToCart('Veg Burger', 60)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food">
+                <h3>Pizza</h3>
+                <p>₹120</p>
+                <button onclick="addToCart('Pizza', 120)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food">
+                <h3>Sandwich</h3>
+                <p>₹50</p>
+                <button onclick="addToCart('Sandwich', 50)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food">
+                <h3>Fresh Juice</h3>
+                <p>₹40</p>
+                <button onclick="addToCart('Fresh Juice', 40)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <h2>Your Cart</h2>
+
+        <ul id="cart"></ul>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button onclick="placeOrder()">Place Order</button>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
