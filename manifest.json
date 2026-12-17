@@ -1,0 +1,10 @@
+
+{
+    "name": "Campus Canteen Ordering System",
+    "short_name": "Canteen",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#f4f4f4",
+    "theme_color": "#4CAF50",
+    "description": "Online campus canteen ordering application"
+}
